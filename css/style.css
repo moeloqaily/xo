@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(2, 6, 32);
+}
+
+
+.container{
+    width: 300px;
+    text-align: center;
+    font-family: system-ui;
+    color:#fff;
+    margin: auto;
+}
+
+.title{
+    background-color: rgb(42, 63, 165);
+    padding: 10px 0;
+    margin: 5px 0;
+    border-radius: 10px;
+    font-family:Bitcount Grid Single;
+    font-size: xx-large;
+    letter-spacing: 1px;
+}
+
+span{
+    color: yellow;
+    font-weight: 700;
+}
+
+.square{
+    height: 90px;
+    width: 90px;
+    background-color: rgb(38, 140, 236) ;
+    float: left;
+    margin: 2px;
+    font-size: 50px;
+    border-radius: 10px;
+
+}
+
+.square:hover{
+    background-color: rgb(165, 9, 221);
+    cursor: pointer;
+}
+
+
+/* زر إعادة التشغيل */
+.reset {
+  margin-top: 20px;
+  font-family:Bitcount Grid Single;
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  background:  rgb(42, 63, 165) ;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(66, 165, 245, 0.4);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.reset:hover {
+  background:rgb(38, 140, 236) ;
+  transform: scale(1.07);
+  box-shadow: 0 6px 14px rgb(38, 140, 236);
+}
+
+
+/* توقيع المبرمج */
+h3 {
+  margin-top: 15px;
+  font-family: Aref Ruqaa Ink;
+  color: #555;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+h3 span {
+  color: #1976d2;
+  font-weight: 100;
+  font-size: small;
+  font-family: Noto Nastaliq Urdu;
+}
+
+/* شكل X و O في اللعبة */
+/* .x, .o { */
+/* } */
+/* العنوان لما يتغير */
+.title.x, .title.o {
+  background: linear-gradient(90deg, #fbc02d, #fdd835);
+  color: #000;
+  font-family: "Bitcount Grid Single", "Press Start 2P", monospace;
+  text-shadow: 0 0 12px rgba(255, 235, 59, 0.8);
+}
+
+
+/* صورة البروفايل */
+.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-top: 15px;
+  border: 3px solid #42a5f5;
+  box-shadow: 0 4px 12px rgba(66, 165, 245, 0.4);
+  object-fit: cover;
+  transition: 0.3s ease;
+}
+
+/* تأثير عند مرور الماوس */
+.profile-pic:hover {
+  transform: scale(1.1) rotate(3deg);
+  box-shadow: 0 6px 16px rgba(66, 165, 245, 0.6);
+}
